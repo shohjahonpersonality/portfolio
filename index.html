@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shohjahon | Student Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+header h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:22px;
+color:#94a3b8;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+background:#3b82f6;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+section{
+padding:80px 10%;
+}
+
+h2{
+margin-bottom:30px;
+font-size:30px;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+ul{
+line-height:2;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#1e293b;
+margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Shohjahon</h1>
+<p>Future Cardiac Surgeon</p>
+<button onclick="document.getElementById('contact').scrollIntoView()">Contact</button>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am 18 years old. I want to become a professional doctor in the future. My second area is trading and investing. I am trying to become a professional in these fields. currently I am improving my knowledge in biology, chemistry and mathematics. because these subjects are the mainstay of the fields I want to pursue.
+
+</p>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Biology</h3>
+<p>Study and research in biology related to human health and medicine.</p>
+</div>
+
+<div class="card">
+<h3>Chemistry</h3>
+<p>Learning chemistry concepts and laboratory knowledge.</p>
+</div>
+
+<div class="card">
+<h3>Trading</h3>
+<p>Experience in trading and investing analysis.</p>
+</div>
+
+</div>
+</section>
+<section id="certificates">
+<h2>Certificates</h2>
+
+<div class="certificates">
+
+<div class="card">
+<h3>Biology</h3>
+<p>National certificate  96% </p>
+<img src="images/name1.jpg" alt="Certificate 1">
+</div>
+
+<div class="card">
+<h3>Chemistry</h3>
+<p>National certificate 99%</p>
+<img src="images/name2.jpg" alt="Certificate 2">
+</div>
+
+<div class="card">
+<h3>History</h3>
+<p>National certificate 100%</p>
+<img src="images/name3.jpg" alt="Certificate 3">
+</div>
+
+<div class="card">
+<h3>Native literature</h3>
+<p>National certificate 100% </p>
+<img src="images/name4.png" alt="Certificate 4">
+</div>
+
+</div>
+
+</section>
+<section id="skills" class="page skills">
+    <h2>My Skills</h2>
+    <p class="skills-subtitle">
+        A balanced combination of scientific knowledge, analytical thinking, and technical development.
+    </p>
+
+    <div class="skills-container">
+
+        <!-- Technical Skills -->
+        <div class="card">
+            <h3>💻 Technical Skills</h3>
+
+            <div class="skill">
+                <div class="skill-top">
+                    <span>Trading Analysis</span>
+                    <span class="percent">60%</span>
+                </div>
+                <div class="skill-bar">
+                   <div class="skill-fill" data-percent="60"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-top">
+                    <span>Research Skills</span>
+                    <span class="percent">80%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-fill" data-percent="80"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-top">
+                    <span>Volleyball</span>
+                    <span class="percent">69%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-fill" data-percent="69"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Academic & Scientific Skills -->
+        <div class="card">
+            <h3>🧪 Academic & Scientific Skills</h3>
+
+            <div class="skill">
+                <div class="skill-top">
+                    <span>Mathematics</span>
+                    <span class="percent">55%</span>
+                </div>
+                <div class="skill-bar">
+                   <div class="skill-fill" data-percent="55"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-top">
+                    <span>Chemistry</span>
+                    <span class="percent">99%</span>
+                </div>
+                <div class="skill-bar">
+                   <div class="skill-fill" data-percent="99"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-top">
+                    <span>Biology</span>
+                    <span class="percent">96%</span>
+                </div>
+                <div class="skill-bar">
+                   <div class="skill-fill" data-percent="96"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-top">
+                    <span>Analytical Problem Solving</span>
+                    <span class="percent">80%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-fill" data-percent="80"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cognitive & Professional Skills -->
+        <div class="card">
+            <h3>🧠 Cognitive & Professional Skills</h3>
+
+            <div class="skill">
+                <div class="skill-top">
+                    <span>Critical Thinking</span>
+                    <span class="percent">90%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-fill" data-percent="90"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-top">
+                    <span>Creative Problem Solving</span>
+                    <span class="percent">87%</span>
+                </div>
+                <div class="skill-bar">
+                   <div class="skill-fill" data-percent="87"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-top">
+                    <span>Laboratory Discipline</span>
+                    <span class="percent">63%</span>
+                </div>
+                <div class="skill-bar">
+                   <div class="skill-fill" data-percent="63"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-top">
+                    <span>Research Curiosity</span>
+                    <span class="percent">70%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-fill" data-percent="70"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-top">
+                    <span>Communication</span>
+                    <span class="percent">82%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-fill" data-percent="82"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-top">
+                    <span>Adaptability</span>
+                    <span class="percent">90%</span>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-fill" data-percent="90"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: shohjahon56@gmail.com</p>
+<p>Telegram: @KAYZEN56</p>
+</section>
+
+<footer>
+<p>© 2026 Shohjahon | Student Portfolio</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
